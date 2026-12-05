@@ -10,10 +10,10 @@
     "discovered_via": "manual"
   },
   "scan": {
-    "id": "scan_2026-12-04T20:04:07Z_7ed07c3f",
-    "started_at": "2026-12-04T20:04:07Z",
-    "completed_at": "2026-12-04T20:18:41Z",
-    "duration_seconds": 874,
+    "id": "scan_2026-12-05T05:10:44Z_ba64f768",
+    "started_at": "2026-12-05T05:10:44Z",
+    "completed_at": "2026-12-05T05:24:24Z",
+    "duration_seconds": 820,
     "engine_version": "3.0.0",
     "scanner_origin": "github-actions-ubuntu-azure",
     "tools_run": [
@@ -30,7 +30,7 @@
   "summary": {
     "subdomain_count": 28,
     "live_subdomain_count": 28,
-    "host_count": 22,
+    "host_count": 21,
     "service_count": 62,
     "newest_cert_expiry_days": 50,
     "top_hosting_org": "Google LLC",
@@ -42,8 +42,8 @@
       "alive": true,
       "is_root": true,
       "discovered_via": "dnsx",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -96,7 +96,7 @@
             "not_before": "2026-11-17T22:29:56Z",
             "not_after": "2027-02-15T23:24:09Z",
             "self_signed": false,
-            "days_to_expiry": 73
+            "days_to_expiry": 72
           }
         }
       ],
@@ -114,10 +114,10 @@
           "ns-cloud-d4.googledomains.com"
         ],
         "txt": [
-          "google-site-verification=Jfm3b4lHZqQJTMRtd5cfIZqHnYzOOU2eLe3LuClg_2g",
-          "linkedin-site-verification=7208f2b4-e4a4-4584-9423-6e135977865d",
           "MS=ms22662979",
-          "v=spf1 include:_spf.google.com ~all"
+          "linkedin-site-verification=7208f2b4-e4a4-4584-9423-6e135977865d",
+          "v=spf1 include:_spf.google.com ~all",
+          "google-site-verification=Jfm3b4lHZqQJTMRtd5cfIZqHnYzOOU2eLe3LuClg_2g"
         ],
         "spf": "v=spf1 include:_spf.google.com ~all",
         "dnssec": false
@@ -189,8 +189,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:41Z",
-      "last_seen": "2026-12-04T20:18:41Z",
+      "first_discovered": "2026-12-05T05:24:24Z",
+      "last_seen": "2026-12-05T05:24:24Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -287,8 +287,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:41Z",
-      "last_seen": "2026-12-04T20:18:41Z",
+      "first_discovered": "2026-12-05T05:24:24Z",
+      "last_seen": "2026-12-05T05:24:24Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -305,49 +305,39 @@
       },
       "hosts": [
         {
-          "ip": "150.171.109.148",
+          "ip": "150.171.110.210",
           "asn": "AS8075",
           "asn_org": "Microsoft Corporation",
           "country": "US",
-          "region": "Arizona",
-          "city": "Phoenix",
+          "region": "Illinois",
+          "city": "Chicago",
           "reverse_dns": null,
           "is_private": false
         },
         {
-          "ip": "150.171.109.151",
+          "ip": "150.171.110.211",
           "asn": "AS8075",
           "asn_org": "Microsoft Corporation",
           "country": "US",
-          "region": "Arizona",
-          "city": "Phoenix",
+          "region": "Illinois",
+          "city": "Chicago",
           "reverse_dns": null,
           "is_private": false
         },
         {
-          "ip": "2603:1061:14:94::1",
+          "ip": "2603:1061:14:1d2::1",
           "asn": "AS8075",
           "asn_org": "Microsoft Corporation",
           "country": "US",
-          "region": "Arizona",
-          "city": "Phoenix",
-          "reverse_dns": null,
-          "is_private": false
-        },
-        {
-          "ip": "2603:1061:14:96::1",
-          "asn": "AS8075",
-          "asn_org": "Microsoft Corporation",
-          "country": "US",
-          "region": "Arizona",
-          "city": "Phoenix",
+          "region": "Illinois",
+          "city": "Chicago",
           "reverse_dns": null,
           "is_private": false
         }
       ],
       "services": [
         {
-          "ip": "150.171.109.151",
+          "ip": "150.171.110.210",
           "port": 80,
           "protocol": "tcp",
           "service": "http",
@@ -355,7 +345,7 @@
           "tls": false
         },
         {
-          "ip": "150.171.109.151",
+          "ip": "150.171.110.210",
           "port": 443,
           "protocol": "tcp",
           "service": "https",
@@ -370,16 +360,16 @@
             "not_before": "2026-10-31T00:00:00Z",
             "not_after": "2027-04-30T23:59:59Z",
             "self_signed": false,
-            "days_to_expiry": 147
+            "days_to_expiry": 146
           }
         }
       ],
       "dns": {
         "a": [
-          "150.171.109.148"
+          "150.171.110.211"
         ],
         "aaaa": [
-          "2603:1061:14:96::1"
+          "2603:1061:14:1d2::1"
         ],
         "cname": "prodex-test-endpoint-gmdgckfpdzbaheaa.z02.azurefd.net",
         "mx": [],
@@ -415,8 +405,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:25Z",
+      "last_seen": "2026-12-05T05:24:25Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -526,8 +516,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:25Z",
+      "last_seen": "2026-12-05T05:24:25Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -637,8 +627,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:25Z",
+      "last_seen": "2026-12-05T05:24:25Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -748,8 +738,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:25Z",
+      "last_seen": "2026-12-05T05:24:25Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -766,7 +756,7 @@
       },
       "hosts": [
         {
-          "ip": "66.33.60.66",
+          "ip": "66.33.60.129",
           "asn": "AS16509",
           "asn_org": "Amazon.com, Inc.",
           "country": "US",
@@ -776,7 +766,7 @@
           "is_private": false
         },
         {
-          "ip": "66.33.60.67",
+          "ip": "66.33.60.194",
           "asn": "AS16509",
           "asn_org": "Amazon.com, Inc.",
           "country": "US",
@@ -786,17 +776,17 @@
           "is_private": false
         },
         {
-          "ip": "76.76.21.142",
+          "ip": "76.76.21.22",
           "asn": "AS16509",
           "asn_org": "Amazon.com, Inc.",
           "country": "US",
-          "region": "California",
-          "city": "Walnut",
+          "region": "Florida",
+          "city": "Rockledge",
           "reverse_dns": null,
           "is_private": false
         },
         {
-          "ip": "76.76.21.98",
+          "ip": "76.76.21.93",
           "asn": "AS16509",
           "asn_org": "Amazon.com, Inc.",
           "country": "US",
@@ -808,7 +798,7 @@
       ],
       "services": [
         {
-          "ip": "66.33.60.66",
+          "ip": "66.33.60.194",
           "port": 80,
           "protocol": "tcp",
           "service": "http",
@@ -816,7 +806,7 @@
           "tls": false
         },
         {
-          "ip": "66.33.60.66",
+          "ip": "66.33.60.194",
           "port": 443,
           "protocol": "tcp",
           "service": "https",
@@ -831,11 +821,11 @@
             "not_before": "2026-10-28T01:53:47Z",
             "not_after": "2027-01-26T01:53:46Z",
             "self_signed": false,
-            "days_to_expiry": 52
+            "days_to_expiry": 51
           }
         },
         {
-          "ip": "76.76.21.142",
+          "ip": "76.76.21.93",
           "port": 80,
           "protocol": "tcp",
           "service": "http",
@@ -843,7 +833,7 @@
           "tls": false
         },
         {
-          "ip": "76.76.21.142",
+          "ip": "76.76.21.93",
           "port": 443,
           "protocol": "tcp",
           "service": "https",
@@ -858,14 +848,14 @@
             "not_before": "2026-10-28T01:53:47Z",
             "not_after": "2027-01-26T01:53:46Z",
             "self_signed": false,
-            "days_to_expiry": 52
+            "days_to_expiry": 51
           }
         }
       ],
       "dns": {
         "a": [
-          "66.33.60.67",
-          "76.76.21.98"
+          "76.76.21.22",
+          "66.33.60.129"
         ],
         "aaaa": [],
         "cname": "cname.mintlify-dns.com",
@@ -912,8 +902,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -1008,8 +998,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -1119,8 +1109,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -1230,8 +1220,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -1341,8 +1331,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -1452,8 +1442,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -1525,7 +1515,7 @@
             "not_before": "2026-11-13T20:23:14Z",
             "not_after": "2027-02-11T20:23:13Z",
             "self_signed": false,
-            "days_to_expiry": 69
+            "days_to_expiry": 68
           }
         },
         {
@@ -1552,7 +1542,7 @@
             "not_before": "2026-11-13T20:23:14Z",
             "not_after": "2027-02-11T20:23:13Z",
             "self_signed": false,
-            "days_to_expiry": 69
+            "days_to_expiry": 68
           }
         },
         {
@@ -1579,15 +1569,15 @@
             "not_before": "2026-11-13T20:23:14Z",
             "not_after": "2027-02-11T20:23:13Z",
             "self_signed": false,
-            "days_to_expiry": 69
+            "days_to_expiry": 68
           }
         }
       ],
       "dns": {
         "a": [
-          "97.107.135.178",
           "170.187.131.209",
-          "185.3.93.228"
+          "185.3.93.228",
+          "97.107.135.178"
         ],
         "aaaa": [],
         "cname": "track.smtp2go.net",
@@ -1621,8 +1611,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -1732,8 +1722,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -1785,7 +1775,7 @@
             "not_before": "2026-11-15T00:37:08Z",
             "not_after": "2027-02-13T01:33:03Z",
             "self_signed": false,
-            "days_to_expiry": 70
+            "days_to_expiry": 69
           }
         }
       ],
@@ -1843,8 +1833,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -1954,8 +1944,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -2007,7 +1997,7 @@
             "not_before": "2026-10-28T23:30:22Z",
             "not_after": "2027-01-26T23:30:21Z",
             "self_signed": false,
-            "days_to_expiry": 53
+            "days_to_expiry": 52
           }
         }
       ],
@@ -2050,8 +2040,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -2152,8 +2142,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -2263,8 +2253,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:26Z",
+      "last_seen": "2026-12-05T05:24:26Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -2374,8 +2364,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:42Z",
-      "last_seen": "2026-12-04T20:18:42Z",
+      "first_discovered": "2026-12-05T05:24:27Z",
+      "last_seen": "2026-12-05T05:24:27Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -2427,7 +2417,7 @@
             "not_before": "2026-11-15T01:03:15Z",
             "not_after": "2027-02-13T01:59:10Z",
             "self_signed": false,
-            "days_to_expiry": 70
+            "days_to_expiry": 69
           }
         }
       ],
@@ -2485,8 +2475,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:43Z",
-      "last_seen": "2026-12-04T20:18:43Z",
+      "first_discovered": "2026-12-05T05:24:27Z",
+      "last_seen": "2026-12-05T05:24:27Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -2583,8 +2573,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:43Z",
-      "last_seen": "2026-12-04T20:18:43Z",
+      "first_discovered": "2026-12-05T05:24:27Z",
+      "last_seen": "2026-12-05T05:24:27Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -2694,8 +2684,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:43Z",
-      "last_seen": "2026-12-04T20:18:43Z",
+      "first_discovered": "2026-12-05T05:24:27Z",
+      "last_seen": "2026-12-05T05:24:27Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -2747,7 +2737,7 @@
             "not_before": "2026-11-20T02:03:58Z",
             "not_after": "2027-02-18T02:59:53Z",
             "self_signed": false,
-            "days_to_expiry": 75
+            "days_to_expiry": 74
           }
         }
       ],
@@ -2805,8 +2795,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:43Z",
-      "last_seen": "2026-12-04T20:18:43Z",
+      "first_discovered": "2026-12-05T05:24:27Z",
+      "last_seen": "2026-12-05T05:24:27Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -2916,8 +2906,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:43Z",
-      "last_seen": "2026-12-04T20:18:43Z",
+      "first_discovered": "2026-12-05T05:24:27Z",
+      "last_seen": "2026-12-05T05:24:27Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -3027,8 +3017,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:43Z",
-      "last_seen": "2026-12-04T20:18:43Z",
+      "first_discovered": "2026-12-05T05:24:27Z",
+      "last_seen": "2026-12-05T05:24:27Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -3138,8 +3128,8 @@
       "alive": true,
       "is_root": false,
       "discovered_via": "subfinder",
-      "first_discovered": "2026-12-04T20:18:43Z",
-      "last_seen": "2026-12-04T20:18:43Z",
+      "first_discovered": "2026-12-05T05:24:27Z",
+      "last_seen": "2026-12-05T05:24:27Z",
       "tags": [],
       "reachability": {
         "live": true,
@@ -3192,7 +3182,7 @@
             "not_before": "2026-11-17T22:29:56Z",
             "not_after": "2027-02-15T23:24:09Z",
             "self_signed": false,
-            "days_to_expiry": 73
+            "days_to_expiry": 72
           }
         }
       ],
@@ -3272,13 +3262,82 @@
     }
   ],
   "phantom_subdomains": [
-    "gitlab.prodexlabs.com",
-    "tour.prodexlabs.com",
-    "web.prodexlabs.com"
+    "tour.prodexlabs.com"
   ],
   "deltas": {
-    "since_scan": "scan_2026-12-04T06:34:38Z_fffb13b2",
+    "since_scan": "scan_2026-12-04T20:04:07Z_7ed07c3f",
     "added": {
+      "subdomains": [],
+      "services": [
+        {
+          "subdomain": "azure-demo.prodexlabs.com",
+          "ip": "150.171.110.210",
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "subdomain": "azure-demo.prodexlabs.com",
+          "ip": "150.171.110.210",
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "subdomain": "docs.prodexlabs.com",
+          "ip": "66.33.60.194",
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "subdomain": "docs.prodexlabs.com",
+          "ip": "66.33.60.194",
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "subdomain": "docs.prodexlabs.com",
+          "ip": "76.76.21.93",
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "subdomain": "docs.prodexlabs.com",
+          "ip": "76.76.21.93",
+          "port": 443,
+          "protocol": "tcp"
+        }
+      ],
+      "hosts": [
+        {
+          "subdomain": "azure-demo.prodexlabs.com",
+          "ip": "150.171.110.210"
+        },
+        {
+          "subdomain": "azure-demo.prodexlabs.com",
+          "ip": "150.171.110.211"
+        },
+        {
+          "subdomain": "azure-demo.prodexlabs.com",
+          "ip": "2603:1061:14:1d2::1"
+        },
+        {
+          "subdomain": "docs.prodexlabs.com",
+          "ip": "66.33.60.129"
+        },
+        {
+          "subdomain": "docs.prodexlabs.com",
+          "ip": "66.33.60.194"
+        },
+        {
+          "subdomain": "docs.prodexlabs.com",
+          "ip": "76.76.21.22"
+        },
+        {
+          "subdomain": "docs.prodexlabs.com",
+          "ip": "76.76.21.93"
+        }
+      ]
+    },
+    "removed": {
       "subdomains": [],
       "services": [
         {
@@ -3353,81 +3412,6 @@
         }
       ]
     },
-    "removed": {
-      "subdomains": [],
-      "services": [
-        {
-          "subdomain": "azure-demo.prodexlabs.com",
-          "ip": "150.171.109.150",
-          "port": 80,
-          "protocol": "tcp"
-        },
-        {
-          "subdomain": "azure-demo.prodexlabs.com",
-          "ip": "150.171.109.150",
-          "port": 443,
-          "protocol": "tcp"
-        },
-        {
-          "subdomain": "docs.prodexlabs.com",
-          "ip": "66.33.60.34",
-          "port": 80,
-          "protocol": "tcp"
-        },
-        {
-          "subdomain": "docs.prodexlabs.com",
-          "ip": "66.33.60.34",
-          "port": 443,
-          "protocol": "tcp"
-        },
-        {
-          "subdomain": "docs.prodexlabs.com",
-          "ip": "76.76.21.164",
-          "port": 80,
-          "protocol": "tcp"
-        },
-        {
-          "subdomain": "docs.prodexlabs.com",
-          "ip": "76.76.21.164",
-          "port": 443,
-          "protocol": "tcp"
-        }
-      ],
-      "hosts": [
-        {
-          "subdomain": "azure-demo.prodexlabs.com",
-          "ip": "150.171.109.145"
-        },
-        {
-          "subdomain": "azure-demo.prodexlabs.com",
-          "ip": "150.171.109.150"
-        },
-        {
-          "subdomain": "azure-demo.prodexlabs.com",
-          "ip": "2603:1061:14:95::1"
-        },
-        {
-          "subdomain": "azure-demo.prodexlabs.com",
-          "ip": "2603:1061:14:99::1"
-        },
-        {
-          "subdomain": "docs.prodexlabs.com",
-          "ip": "66.33.60.194"
-        },
-        {
-          "subdomain": "docs.prodexlabs.com",
-          "ip": "66.33.60.34"
-        },
-        {
-          "subdomain": "docs.prodexlabs.com",
-          "ip": "76.76.21.164"
-        },
-        {
-          "subdomain": "docs.prodexlabs.com",
-          "ip": "76.76.21.93"
-        }
-      ]
-    },
     "changed": {
       "fingerprint": [],
       "cert": [],
@@ -3435,237 +3419,6 @@
     }
   },
   "history": [
-    {
-      "scan_id": "scan_2026-11-02T18:19:46Z_da027158",
-      "started_at": "2026-11-02T18:19:46Z",
-      "completed_at": "2026-11-02T18:33:16Z",
-      "subdomain_count": 29,
-      "live_subdomain_count": 29,
-      "host_count": 23,
-      "service_count": 64,
-      "subdomain_names": [
-        "atlantis-gcp.prodexlabs.com",
-        "azure-demo.prodexlabs.com",
-        "bitec.prodexlabs.com",
-        "cooked.prodexlabs.com",
-        "dass.prodexlabs.com",
-        "demo.prodexlabs.com",
-        "docs.prodexlabs.com",
-        "gov.prodexlabs.com",
-        "highcom.prodexlabs.com",
-        "l3h-ivs.prodexlabs.com",
-        "l3h-nh.prodexlabs.com",
-        "l3h-ss.prodexlabs.com",
-        "link.prodexlabs.com",
-        "littleleaffarms.prodexlabs.com",
-        "oidc-test.prodexlabs.com",
-        "panthalassa.prodexlabs.com",
-        "ph-test.prodexlabs.com",
-        "preview.prodexlabs.com",
-        "prod.prodexlabs.com",
-        "prodexlabs.com",
-        "prosalud-staging.prodexlabs.com",
-        "prosalud.prodexlabs.com",
-        "sandbox.prodexlabs.com",
-        "staging.prodexlabs.com",
-        "time.prodexlabs.com",
-        "tour.prodexlabs.com",
-        "trial.prodexlabs.com",
-        "uat.prodexlabs.com",
-        "www.prodexlabs.com"
-      ],
-      "ports_by_sub": {
-        "prodexlabs.com": {
-          "8.232.147.166": [
-            80,
-            443
-          ]
-        },
-        "atlantis-gcp.prodexlabs.com": {
-          "34.67.20.186": [
-            80,
-            443
-          ]
-        },
-        "azure-demo.prodexlabs.com": {
-          "150.171.109.66": [
-            80,
-            443
-          ]
-        },
-        "bitec.prodexlabs.com": {
-          "136.81.173.196": [
-            80,
-            443
-          ]
-        },
-        "cooked.prodexlabs.com": {
-          "8.232.147.166": [
-            80,
-            443
-          ]
-        },
-        "dass.prodexlabs.com": {
-          "136.81.173.196": [
-            80,
-            443
-          ]
-        },
-        "demo.prodexlabs.com": {
-          "136.81.173.196": [
-            80,
-            443
-          ]
-        },
-        "docs.prodexlabs.com": {
-          "66.33.60.66": [
-            80,
-            443
-          ],
-          "76.76.21.142": [
-            80,
-            443
-          ]
-        },
-        "gov.prodexlabs.com": {
-          "52.244.87.51": [
-            80,
-            443
-          ]
-        },
-        "highcom.prodexlabs.com": {
-          "136.81.173.196": [
-            80,
-            443
-          ]
-        },
-        "l3h-ivs.prodexlabs.com": {
-          "136.81.173.196": [
-            80,
-            443
-          ]
-        },
-        "l3h-nh.prodexlabs.com": {
-          "136.81.173.196": [
-            80,
-            443
-          ]
-        },
-        "l3h-ss.prodexlabs.com": {
-          "136.81.173.196": [
-            80,
-            443
-          ]
-        },
-        "link.prodexlabs.com": {
-          "170.187.131.209": [
-            80,
-            443
-          ],
-          "185.3.93.228": [
-            80,
-            443
-          ],
-          "97.107.135.178": [
-            80,
-            443
-          ]
-        },
-        "littleleaffarms.prodexlabs.com": {
-          "136.81.173.196": [
-            80,
-            443
-          ]
-        },
-        "oidc-test.prodexlabs.com": {
-          "136.81.198.25": [
-            80,
-            443
-          ]
-        },
-        "panthalassa.prodexlabs.com": {
-          "136.81.173.196": [
-            80,
-            443
-          ]
-        },
-        "ph-test.prodexlabs.com": {
-          "20.158.99.117": [
-            80,
-            443
-          ]
-        },
-        "preview.prodexlabs.com": {
-          "34.54.236.210": [
-            80,
-            443
-          ]
-        },
-        "prod.prodexlabs.com": {
-          "136.81.173.196": [
-            80,
-            443
-          ]
-        },
-        "prosalud-staging.prodexlabs.com": {
-          "136.81.196.61": [
-            80,
-            443
-          ]
-        },
-        "prosalud.prodexlabs.com": {
-          "136.81.194.166": [
-            80,
-            443
-          ]
-        },
-        "sandbox.prodexlabs.com": {
-          "136.81.198.25": [
-            80,
-            443
-          ]
-        },
-        "staging.prodexlabs.com": {
-          "136.81.178.35": [
-            80,
-            443
-          ]
-        },
-        "time.prodexlabs.com": {
-          "136.81.173.196": [
-            80,
-            443
-          ]
-        },
-        "tour.prodexlabs.com": {
-          "34.36.153.196": [
-            80,
-            443
-          ]
-        },
-        "trial.prodexlabs.com": {
-          "136.81.173.196": [
-            80,
-            443
-          ]
-        },
-        "uat.prodexlabs.com": {
-          "136.69.87.98": [
-            80,
-            443
-          ]
-        },
-        "www.prodexlabs.com": {
-          "8.232.147.166": [
-            80,
-            443
-          ]
-        }
-      },
-      "tech_versions": {
-        "Nginx": "1.31.6"
-      }
-    },
     {
       "scan_id": "scan_2026-11-03T00:07:00Z_44a3aacb",
       "started_at": "2026-11-03T00:07:00Z",
@@ -31522,18 +31275,242 @@
       "tech_versions": {
         "Nginx": "1.31.10"
       }
+    },
+    {
+      "scan_id": "scan_2026-12-05T05:10:44Z_ba64f768",
+      "started_at": "2026-12-05T05:10:44Z",
+      "completed_at": "2026-12-05T05:24:24Z",
+      "subdomain_count": 28,
+      "live_subdomain_count": 28,
+      "host_count": 21,
+      "service_count": 62,
+      "subdomain_names": [
+        "atlantis-gcp.prodexlabs.com",
+        "azure-demo.prodexlabs.com",
+        "bitec.prodexlabs.com",
+        "dass.prodexlabs.com",
+        "demo.prodexlabs.com",
+        "docs.prodexlabs.com",
+        "gov.prodexlabs.com",
+        "highcom.prodexlabs.com",
+        "l3h-ivs.prodexlabs.com",
+        "l3h-nh.prodexlabs.com",
+        "l3h-ss.prodexlabs.com",
+        "link.prodexlabs.com",
+        "littleleaffarms.prodexlabs.com",
+        "oidc-test.prodexlabs.com",
+        "panthalassa.prodexlabs.com",
+        "ph-test.prodexlabs.com",
+        "preview.prodexlabs.com",
+        "prod.prodexlabs.com",
+        "prodexlabs.com",
+        "prosalud-staging.prodexlabs.com",
+        "prosalud.prodexlabs.com",
+        "pulse.uat.prodexlabs.com",
+        "sandbox.prodexlabs.com",
+        "staging.prodexlabs.com",
+        "time.prodexlabs.com",
+        "trial.prodexlabs.com",
+        "uat.prodexlabs.com",
+        "www.prodexlabs.com"
+      ],
+      "ports_by_sub": {
+        "prodexlabs.com": {
+          "8.232.147.166": [
+            80,
+            443
+          ]
+        },
+        "atlantis-gcp.prodexlabs.com": {
+          "8.232.151.131": [
+            80,
+            443
+          ]
+        },
+        "azure-demo.prodexlabs.com": {
+          "150.171.110.210": [
+            80,
+            443
+          ]
+        },
+        "bitec.prodexlabs.com": {
+          "136.81.173.196": [
+            80,
+            443
+          ]
+        },
+        "dass.prodexlabs.com": {
+          "136.81.173.196": [
+            80,
+            443
+          ]
+        },
+        "demo.prodexlabs.com": {
+          "136.81.173.196": [
+            80,
+            443
+          ]
+        },
+        "docs.prodexlabs.com": {
+          "66.33.60.194": [
+            80,
+            443
+          ],
+          "76.76.21.93": [
+            80,
+            443
+          ]
+        },
+        "gov.prodexlabs.com": {
+          "52.244.87.51": [
+            80,
+            443
+          ]
+        },
+        "highcom.prodexlabs.com": {
+          "136.81.173.196": [
+            80,
+            443
+          ]
+        },
+        "l3h-ivs.prodexlabs.com": {
+          "136.81.173.196": [
+            80,
+            443
+          ]
+        },
+        "l3h-nh.prodexlabs.com": {
+          "136.81.173.196": [
+            80,
+            443
+          ]
+        },
+        "l3h-ss.prodexlabs.com": {
+          "136.81.173.196": [
+            80,
+            443
+          ]
+        },
+        "link.prodexlabs.com": {
+          "170.187.131.209": [
+            80,
+            443
+          ],
+          "185.3.93.228": [
+            80,
+            443
+          ],
+          "97.107.135.178": [
+            80,
+            443
+          ]
+        },
+        "littleleaffarms.prodexlabs.com": {
+          "136.81.173.196": [
+            80,
+            443
+          ]
+        },
+        "oidc-test.prodexlabs.com": {
+          "136.81.198.25": [
+            80,
+            443
+          ]
+        },
+        "panthalassa.prodexlabs.com": {
+          "136.81.173.196": [
+            80,
+            443
+          ]
+        },
+        "ph-test.prodexlabs.com": {
+          "20.158.99.117": [
+            80,
+            443
+          ]
+        },
+        "preview.prodexlabs.com": {
+          "34.54.236.210": [
+            80,
+            443
+          ]
+        },
+        "prod.prodexlabs.com": {
+          "136.81.173.196": [
+            80,
+            443
+          ]
+        },
+        "prosalud-staging.prodexlabs.com": {
+          "136.81.196.61": [
+            80,
+            443
+          ]
+        },
+        "prosalud.prodexlabs.com": {
+          "136.81.194.166": [
+            80,
+            443
+          ]
+        },
+        "pulse.uat.prodexlabs.com": {
+          "136.69.87.98": [
+            80,
+            443
+          ]
+        },
+        "sandbox.prodexlabs.com": {
+          "136.81.198.25": [
+            80,
+            443
+          ]
+        },
+        "staging.prodexlabs.com": {
+          "136.81.178.35": [
+            80,
+            443
+          ]
+        },
+        "time.prodexlabs.com": {
+          "136.81.173.196": [
+            80,
+            443
+          ]
+        },
+        "trial.prodexlabs.com": {
+          "136.81.173.196": [
+            80,
+            443
+          ]
+        },
+        "uat.prodexlabs.com": {
+          "136.69.87.98": [
+            80,
+            443
+          ]
+        },
+        "www.prodexlabs.com": {
+          "8.232.147.166": [
+            80,
+            443
+          ]
+        }
+      },
+      "tech_versions": {
+        "Nginx": "1.31.10"
+      }
     }
   ],
   "dns_readings": {
     "atlantis-gcp.prodexlabs.com": {
       "name": "atlantis-gcp.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 58,
+          "ttl": 37,
           "values": [
             "8.232.151.131"
           ]
@@ -31580,7 +31557,7 @@
     "azure-demo.prodexlabs.com": {
       "name": "azure-demo.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "cname_chain": [
@@ -31589,9 +31566,9 @@
           ],
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 2,
+          "ttl": 6,
           "values": [
-            "150.171.109.151"
+            "150.171.110.210"
           ]
         },
         "aaaa": {
@@ -31601,15 +31578,15 @@
           ],
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 8,
+          "ttl": 7,
           "values": [
-            "2603:1061:14:96::1"
+            "2603:1061:14:1d2::1"
           ]
         },
         "cname": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 2,
+          "ttl": 6,
           "values": [
             "prodex-test-endpoint-gmdgckfpdzbaheaa.z02.azurefd.net"
           ]
@@ -31647,11 +31624,11 @@
       },
       "nx_streak": 0,
       "owners": {
-        "150.171.109.151": {
+        "150.171.110.210": {
           "asn": "AS8075",
           "asn_org": "Microsoft Corporation"
         },
-        "2603:1061:14:96::1": {
+        "2603:1061:14:1d2::1": {
           "asn": "AS8075",
           "asn_org": "Microsoft Corporation"
         }
@@ -31660,12 +31637,12 @@
     "bitec.prodexlabs.com": {
       "name": "bitec.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 277,
+          "ttl": 297,
           "values": [
             "136.81.173.196"
           ]
@@ -31712,12 +31689,12 @@
     "dass.prodexlabs.com": {
       "name": "dass.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 298,
+          "ttl": 297,
           "values": [
             "136.81.173.196"
           ]
@@ -31764,12 +31741,12 @@
     "demo.prodexlabs.com": {
       "name": "demo.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 265,
+          "ttl": 242,
           "values": [
             "136.81.173.196"
           ]
@@ -31816,7 +31793,7 @@
     "docs.prodexlabs.com": {
       "name": "docs.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "cname_chain": [
@@ -31825,10 +31802,10 @@
           ],
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 15,
+          "ttl": 3,
           "values": [
-            "66.33.60.34",
-            "76.76.21.164"
+            "66.33.60.129",
+            "76.76.21.22"
           ]
         },
         "aaaa": {
@@ -31844,7 +31821,7 @@
         "cname": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 15,
+          "ttl": 3,
           "values": [
             "cname.mintlify-dns.com"
           ]
@@ -31866,7 +31843,7 @@
           ],
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 445,
+          "ttl": 1056,
           "values": [
             "ns1.vercel-dns-3.com",
             "ns2.vercel-dns-3.com",
@@ -31885,12 +31862,22 @@
           "values": []
         }
       },
-      "nx_streak": 0
+      "nx_streak": 0,
+      "owners": {
+        "66.33.60.129": {
+          "asn": "AS16509",
+          "asn_org": "Amazon.com, Inc."
+        },
+        "76.76.21.22": {
+          "asn": "AS16509",
+          "asn_org": "Amazon.com, Inc."
+        }
+      }
     },
     "gov.prodexlabs.com": {
       "name": "gov.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
@@ -31942,7 +31929,7 @@
     "highcom.prodexlabs.com": {
       "name": "highcom.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
@@ -31994,12 +31981,12 @@
     "l3h-ivs.prodexlabs.com": {
       "name": "l3h-ivs.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 298,
+          "ttl": 277,
           "values": [
             "136.81.173.196"
           ]
@@ -32046,7 +32033,7 @@
     "l3h-nh.prodexlabs.com": {
       "name": "l3h-nh.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
@@ -32098,12 +32085,12 @@
     "l3h-ss.prodexlabs.com": {
       "name": "l3h-ss.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 277,
+          "ttl": 298,
           "values": [
             "136.81.173.196"
           ]
@@ -32150,7 +32137,7 @@
     "link.prodexlabs.com": {
       "name": "link.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "cname_chain": [
@@ -32158,7 +32145,7 @@
           ],
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 37,
+          "ttl": 36,
           "values": [
             "170.187.131.209",
             "185.3.93.228",
@@ -32177,7 +32164,7 @@
         "cname": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 37,
+          "ttl": 36,
           "values": [
             "track.smtp2go.net"
           ]
@@ -32233,7 +32220,7 @@
     "littleleaffarms.prodexlabs.com": {
       "name": "littleleaffarms.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:13Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
@@ -32285,12 +32272,12 @@
     "oidc-test.prodexlabs.com": {
       "name": "oidc-test.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 37,
+          "ttl": 58,
           "values": [
             "136.81.198.25"
           ]
@@ -32337,12 +32324,12 @@
     "panthalassa.prodexlabs.com": {
       "name": "panthalassa.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 277,
+          "ttl": 298,
           "values": [
             "136.81.173.196"
           ]
@@ -32389,7 +32376,7 @@
     "ph-test.prodexlabs.com": {
       "name": "ph-test.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
@@ -32441,12 +32428,12 @@
     "preview.prodexlabs.com": {
       "name": "preview.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 25,
+          "ttl": 2,
           "values": [
             "34.54.236.210"
           ]
@@ -32493,12 +32480,12 @@
     "prod.prodexlabs.com": {
       "name": "prod.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 266,
+          "ttl": 243,
           "values": [
             "136.81.173.196"
           ]
@@ -32553,12 +32540,12 @@
       ],
       "ns_counted_basis": "everyday",
       "ns_disagreement": null,
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 27,
+          "ttl": 4,
           "values": [
             "8.232.147.166"
           ]
@@ -32578,7 +32565,7 @@
         "dmarc": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 24,
+          "ttl": 1,
           "values": [
             "v=DMARC1; p=quarantine; rua=mailto:dmarc@prodexlabs.com; pct=100"
           ]
@@ -32586,7 +32573,7 @@
         "mx": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 23,
+          "ttl": 1,
           "values": [
             "1 aspmx.l.google.com",
             "10 alt3.aspmx.l.google.com",
@@ -32598,7 +32585,7 @@
         "ns": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 861,
+          "ttl": 148,
           "values": [
             "ns-cloud-d1.googledomains.com",
             "ns-cloud-d2.googledomains.com",
@@ -32609,7 +32596,7 @@
         "txt": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 24,
+          "ttl": 1,
           "values": [
             "MS=ms22662979",
             "google-site-verification=Jfm3b4lHZqQJTMRtd5cfIZqHnYzOOU2eLe3LuClg_2g",
@@ -32629,7 +32616,7 @@
     "prosalud-staging.prodexlabs.com": {
       "name": "prosalud-staging.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
@@ -32681,12 +32668,12 @@
     "prosalud.prodexlabs.com": {
       "name": "prosalud.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 277,
+          "ttl": 298,
           "values": [
             "136.81.194.166"
           ]
@@ -32733,7 +32720,7 @@
     "pulse.uat.prodexlabs.com": {
       "name": "pulse.uat.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
@@ -32785,12 +32772,12 @@
     "sandbox.prodexlabs.com": {
       "name": "sandbox.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 25,
+          "ttl": 2,
           "values": [
             "136.81.198.25"
           ]
@@ -32837,12 +32824,12 @@
     "staging.prodexlabs.com": {
       "name": "staging.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 25,
+          "ttl": 2,
           "values": [
             "136.81.178.35"
           ]
@@ -32889,12 +32876,12 @@
     "time.prodexlabs.com": {
       "name": "time.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:14Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 299,
+          "ttl": 298,
           "values": [
             "136.81.173.196"
           ]
@@ -32941,7 +32928,7 @@
     "tour.prodexlabs.com": {
       "name": "tour.prodexlabs.com",
       "name_status": "nxdomain",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:13Z",
       "records": {
         "a": {
           "health": "nxdomain",
@@ -32980,17 +32967,17 @@
           "values": []
         }
       },
-      "nx_streak": 3
+      "nx_streak": 4
     },
     "trial.prodexlabs.com": {
       "name": "trial.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:14Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 299,
+          "ttl": 298,
           "values": [
             "136.81.173.196"
           ]
@@ -33037,12 +33024,12 @@
     "uat.prodexlabs.com": {
       "name": "uat.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:14Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 265,
+          "ttl": 241,
           "values": [
             "136.69.87.98"
           ]
@@ -33089,12 +33076,12 @@
     "www.prodexlabs.com": {
       "name": "www.prodexlabs.com",
       "name_status": "exists",
-      "read_at": "2026-12-04T20:05:14Z",
+      "read_at": "2026-12-05T05:12:14Z",
       "records": {
         "a": {
           "health": "ok",
           "status": "NOERROR",
-          "ttl": 24,
+          "ttl": 1,
           "values": [
             "8.232.147.166"
           ]
